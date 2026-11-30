@@ -8,7 +8,7 @@ Discover products from [BetterLaunch](https://betterlaunch.app) for one ISO laun
 week at a time, sorted by votes in descending order. Each sync replaces the
 previous week's product list.
 
-**32 products · 1 launch weeks · 2 sponsors**
+**31 products · 1 launch weeks · 2 sponsors**
 
 ## Sponsors
 
@@ -19,44 +19,43 @@ Products that have supported BetterLaunch, including past sponsors.
 | [Nbility](https://nbility.ai/) | Access the world's most powerful models through a single APl |
 | [AI Free video](https://aifree.video/) | Free AI Video Generator: Turn Text or Photos Into Video |
 
-## Products for 2026-W48
+## Products for 2026-W49
 
-### 2026-W48
+### 2026-W49
 
 | Product | Description | Website |
 | --- | --- | --- |
-| [AITDK](https://betterlaunch.app/p/aitdk) | Free AI SEO Tools, AI Generator for SEO | [Website](https://aitdk.com/) |
-| [PruneSEO](https://betterlaunch.app/p/pruneseo) | Indexation audit for large websites. Find the URLs Google isn't indexing and turn them into a cleanup plan. | [Website](https://pruneseo.com/) |
-| [HolidayCalendar](https://betterlaunch.app/p/holidaycalendar) | Public holidays, international observances, and printable calendars in one organized calendar platform. | [Website](https://holidaycalendar.org/) |
-| [ClassroomTimers](https://betterlaunch.app/p/classroomtimers) | Free classroom timers that keep lessons moving. | [Website](https://classroomtimers.app/) |
-| ⭐ [Alayo Workbench](https://betterlaunch.app/p/alayo-workbench) | Your Mac folders on a canvas. AI proposes, you approve. | [Website](https://alayo.ai/) |
-| ⭐ [Plimo](https://betterlaunch.app/p/plimo) | AI images and videos from trending templates or your idea | [Website](https://plimo.ai/) |
-| [GeoGen](https://betterlaunch.app/p/geogen) | AI visibility for brands, white-label and API for partners | [Website](https://geogen.io/) |
-| [Callmodels](https://betterlaunch.app/p/callmodels) | One Unified AI API for Leading Models Built for Better Margins | [Website](https://callmodels.dev/) |
-| [BabaPic](https://betterlaunch.app/p/babapic) | BabaPic is a native macOS app for batch image compression and format conversion — drag, drop, done. One-time $19 purchase, no subscription. | [Website](https://babapic.cc/) |
-| [Luvvoice](https://betterlaunch.app/p/luvvoice) | Free text to speech over 200 voices and 70 languages | [Website](https://luvvoice.com/) |
-| [ChatPDFGPT](https://betterlaunch.app/p/chatpdfgpt) | Chat with any PDF in seconds | [Website](https://chatpdfgpt.ai/) |
-| [AI Texture](https://betterlaunch.app/p/ai-texture) | AI-powered seamless texture and PBR material generation for 3D artists, game teams, and render workflows. | [Website](https://aitexture.ai/) |
-| [XReach](https://betterlaunch.app/p/xreach) | Promote your product in relevant X conversations | [Website](https://getxleads.co/) |
-| [Pineify AI](https://betterlaunch.app/p/pineify-ai) | Build trading scripts with AI and research stocks in one workspace | [Website](https://pineify.app/) |
-| [AdsCrawl](https://betterlaunch.app/p/adscrawl) | Cloud browser and web extraction APIs for developers and AI agents | [Website](https://adscrawl.net/) |
-| [GSC Vault](https://betterlaunch.app/p/gsc-vault) | Find unindexed pages and keep Search Console data forever | [Website](https://gscvault.app/) |
-| [JobsAICopilot](https://betterlaunch.app/p/jobsaicopilot) | Your AI applies to jobs while you sleep. | [Website](https://jobsaicopilot.com/) |
-| [Story Generator](https://betterlaunch.app/p/story-generator) | Create Stories with AI Online | [Website](https://story-generator.net/) |
-| [Transpic](https://betterlaunch.app/p/transpic) | Private AI image translator | [Website](https://transpic.ai/) |
-| [RemakeMeme](https://betterlaunch.app/p/remakememe) | Remake Viral Videos with AI | [Website](https://remakememe.com/) |
-| [AI Photo Animator](https://betterlaunch.app/p/ai-photo-animator) | Turn still photos into short AI videos | [Website](https://aiphotoanimator.ai/) |
-| [Firsto](https://betterlaunch.app/p/firsto) | The product launch platform where every launch gets a permanent page, and 99% are indexed by Google within 24 hours of going live. | [Website](https://firsto.co/) |
-| [AppleWalls](https://betterlaunch.app/p/applewalls) | Original 4K/5K/6K Wallpapers for iPhone, iPad, and Mac. Download built-in backgrounds from all iOS, iPadOS, and macOS versions to bring a pure native aesthetic to your screen. | [Website](https://applewalls.com/) |
-| [Check AI Free](https://betterlaunch.app/p/check-ai-free) | Free AI image detector — is this image AI? | [Website](https://checkaifree.com/) |
-| [BoopReel](https://betterlaunch.app/p/boopreel) | AI pet dance video generator: make your pet dance | [Website](https://boopreel.com/) |
-| [Travel Itinerary Template](https://betterlaunch.app/p/travel-itinerary-template) | Free travel itinerary templates — edit online, download PDF/Excel/calendar | [Website](https://travelitinerarytemplate.app/) |
-| [ToolifyNav](https://betterlaunch.app/p/toolifynav) | Find the right AI tool for the job. | [Website](https://toolifynav.com/) |
-| [STL Splitter](https://betterlaunch.app/p/stl-splitter) | Split STL Files Online, Free STL Cutter for 3D Printing | [Website](https://stlsplitter.com/) |
-| [KaChiKa](https://betterlaunch.app/p/kachika) | Turn Everything Around You into Words You Actually Speak | [Website](https://kachika.app/) |
-| [NOVGEN3D](https://betterlaunch.app/p/novgen3d) | A little less setup. A little more making. | [Website](https://novagen3d.com/) |
-| [AI Clothes Swapper](https://betterlaunch.app/p/ai-clothes-swapper) | Put any outfit on your own photo with AI. Keeps your face, pose and background. | [Website](https://aiclothesswapper.com/) |
-| [Reeling](https://betterlaunch.app/p/reeling) | Social publishing workspace for content preparation, video ads, and scheduling | [Website](https://reeling.app/) |
+| ⭐ [Vettaly](https://betterlaunch.app/p/vettaly) | Vettaly is an SEO action engine and technical audit platform | [Website](https://vettaly.com/) |
+| [MiniMax H3 Image Gen](https://betterlaunch.app/p/minimax-h3-image-gen) | Generate and edit images with MiniMax H3 Image in your browser. | [Website](https://h3imagegen.com/) |
+| [AskAiRank](https://betterlaunch.app/p/askairank) | Track your brand visibility in AI search answers | [Website](https://askairank.com/) |
+| [amz.do](https://betterlaunch.app/p/amz-do) | Amazon Super URL generator and short-link tracker for external traffic | [Website](https://amz.do/) |
+| [Cuff: Blood Pressure Tracker](https://betterlaunch.app/p/cuff-blood-pressure-tracker) | Free manual blood pressure log for iPhone and Android. Use a separate monitor. PDF export is paid and needs at least four protocol readings. | [Website](https://cuffapp.com/) |
+| [Scientific Figure AI](https://betterlaunch.app/p/scientific-figure-ai) | Turn research ideas into editable scientific figures. | [Website](https://scientificfigureai.com/) |
+| [Comicory](https://betterlaunch.app/p/comicory) | AI comic generator with consistent characters | [Website](https://comicory.com/) |
+| [XCrawl](https://betterlaunch.app/p/xcrawl) | Live web data for AI agents, RAG and automations | [Website](https://xcrawl.ai/) |
+| [Enlyo](https://betterlaunch.app/p/enlyo) | Video analysis software for coaches and clubs | [Website](https://enlyo.com/) |
+| [PageVeil](https://betterlaunch.app/p/pageveil) | Share your screen, not your data. | [Website](https://pageveil.net/) |
+| [Narrated animations that explain a science or history concept](https://betterlaunch.app/p/narrated-animations-that-explain-a-science-or-history-concept) | Type one sentence about a topic and get a short educational animation | [Website](https://fogsight.ai/) |
+| [YepShot](https://betterlaunch.app/p/yepshot) | Change one thing in your photo. Nothing else moves — prompt-based AI photo editor with brush control. | [Website](https://yepshot.com/) |
+| [TarotGuide](https://betterlaunch.app/p/tarotguide) | Free online tarot card readings powered by AI. Get instant guidance with authentic interpretations for love, career, and life decisions. Available 24/7. | [Website](https://tarotguide.net/) |
+| [Photo Enhancer](https://betterlaunch.app/p/photo-enhancer) | Clearer photos, with you in control. | [Website](https://enhancerphoto.com/) |
+| [VideoCompress](https://betterlaunch.app/p/videocompress) | Free online video compression for MP4, MOV, WebM, MKV, AVI, and everyday video files. | [Website](https://videocompress.io/) |
+| [Favore.ai](https://betterlaunch.app/p/favore-ai) | An AI image and video creation platform for commercial visuals, design exploration, and personal expression. | [Website](https://favore.ai/) |
+| [LaunchDirectories](https://betterlaunch.app/p/launchdirectories) | The largest curated database of 100+ startup directories and SaaS listing sites. | [Website](https://launchdirectories.com/) |
+| [GetRender](https://betterlaunch.app/p/getrender) | AI Architectural Rendering &#38; Design Tools | [Website](https://getrender.ai/) |
+| [MemoTune](https://betterlaunch.app/p/memotune) | AI Song Generator: Free, Royalty-Free Songs | [Website](https://memotune.com/) |
+| [Nope](https://betterlaunch.app/p/nope) | 垃圾短信， 别闹。 | [Website](https://nope.hailab.dev/) |
+| [AIHuntList](https://betterlaunch.app/p/aihuntlist) | AIHuntList is the best AI products directory, AI tools list, and AI Apps list. | [Website](https://aihuntlist.com/) |
+| [Outlier](https://betterlaunch.app/p/outlier) | The unlimited rare-answer game. Name the answer nobody else gives. | [Website](https://playkrillion.net/) |
+| [VideoCome](https://betterlaunch.app/p/videocome) | Edit, translate and improve your videos. | [Website](https://videocome.com/) |
+| [MicroNotch](https://betterlaunch.app/p/micronotch) | A little notch, a lot more Mac. | [Website](https://micronotch.app/) |
+| [PhWalls](https://betterlaunch.app/p/phwalls) | PhWalls collects stock phone wallpapers from Samsung, Google Pixel, Xiaomi, HUAWEI, and OPPO and other brands, plus Windows and Ubuntu desktop wallpapers. | [Website](https://phwalls.com/) |
+| [getgiffgaff](https://betterlaunch.app/p/getgiffgaff) | giffgaff UK physical SIM cards for users in mainland China | [Website](https://getgiffgaff.com/) |
+| [ReelToScript](https://betterlaunch.app/p/reeltoscript) | Paste a Reel, TikTok or video link and get the script as text, with timestamps. First one free, then 3 a day with a free account. | [Website](https://reeltoscript.com/) |
+| [Yan](https://betterlaunch.app/p/yan) | AVANT-GARDE VISUAL LAB &#38; GLITCH ENGINE | [Website](https://yan.yichenlab.com/) |
+| [KotobaHoshi](https://betterlaunch.app/p/kotobahoshi) | Explore Japanese vocabulary with illustrations, audio and example sentences. | [Website](https://kotobahoshi.com/) |
+| [WhyItEarns](https://betterlaunch.app/p/whyitearns) | AI products that make money, taken apart so you can build one | [Website](https://whyitearns.com/) |
+| [VoiceFleet](https://betterlaunch.app/p/voicefleet) | AI inbound voice receptionist for calls, messages, and appointments | [Website](https://voicefleet.ai/) |
 
 ## About
 
